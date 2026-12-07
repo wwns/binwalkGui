@@ -334,7 +334,8 @@ binwalkGui/
 ├── .gitignore                           # Ignorowane artefakty Python/PyQt6/Binwalk
 ├── .github/
 │   └── workflows/
-│       └── ci.yml                       # Pipeline GitHub Actions (binwalk + compileall + unittest offscreen)
+│       ├── ci.yml                       # Pipeline GitHub Actions (binwalk + compileall + unittest offscreen)
+│       └── release.yml                  # Automatyczne wydania GitHub Release dla tagów v*
 ├── .vscode/
 │   ├── launch.json                      # Konfiguracje debugowania GUI i testów
 │   ├── settings.json                    # Interpreter Pythona i unittest
